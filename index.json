@@ -1,1 +1,33 @@
-{"badgeLabel":"SHI","contact":{"website":"https://github.com/fluxxex90etc/shiawase-extensions"},"extensionList":{"extensions":[]},"name":"Shiawase","signingKey":"8733f135346a9fdf2ff9cb138d3d0a65e61f7a81a75a12206628711f84002be9"}
+{
+  "name": "Shiawase",
+  "badgeLabel": "SHI",
+  "signingKey": "8733f135346a9fdf2ff9cb138d3d0a65e61f7a81a75a12206628711f84002be9",
+  "contact": {
+    "website": "https://github.com/fluxxex90etc/shiawase-extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Ryukomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.ryukomik",
+        "resources": {
+          "apkUrl": "https://github.com/fluxxex90etc/shiawase-manga-repo/releases/download/d4d7008/tachiyomi-id.ryukomik-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-extensions@main/src/id/ryukomik/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/fluxxex90etc/shiawase-manga-repo/releases/download/d4d7008/tachiyomi-id.ryukomik-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8514921831398456146",
+            "name": "Ryukomik",
+            "language": "id",
+            "homeUrl": "https://ryukomik.com"
+          }
+        ]
+      }
+    ]
+  }
+}
