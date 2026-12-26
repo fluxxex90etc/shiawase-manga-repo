@@ -8,6 +8,27 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "LezhinUS",
+        "packageName": "eu.kanade.tachiyomi.extension.en.lezhinus",
+        "resources": {
+          "apkUrl": "https://github.com/fluxxex90etc/shiawase-manga-repo/releases/download/3bfc96d/tachiyomi-en.lezhinus-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/fluxxex90etc/shiawase-extensions@main/src/en/lezhinus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/fluxxex90etc/shiawase-manga-repo/releases/download/3bfc96d/tachiyomi-en.lezhinus-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "438389425865523155",
+            "name": "LezhinUS",
+            "language": "en",
+            "homeUrl": "https://www.lezhinus.com"
+          }
+        ]
+      },
+      {
         "name": "Ryukomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.ryukomik",
         "resources": {
